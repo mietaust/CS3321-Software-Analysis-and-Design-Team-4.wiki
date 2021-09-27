@@ -17,9 +17,9 @@
 Our team will be implementing a lite version of Monopoloy. This game will use a desktop client to handle user input and a remote server to handle game logic and keep track of the game's current status, as well as updating game clients to reflect the state of the game. 
 ### Minimum Technologies Used
 * Frontend Language: TBD
-     ** Testing Framework: TBD
+     * * Testing Framework: TBD
 * Backend Language: TBD
-     ** Testing Framework: TBD
+     * * Testing Framework: TBD
 * MS Framework: TBD
 * UI Framework: TBD
 
